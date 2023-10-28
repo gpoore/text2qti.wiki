@@ -1,0 +1,3 @@
+## Links related to text2qti
+
+* From [stevenbell](https://github.com/stevenbell):  In the spirit of avoiding Canvas' interface and doing things on the command-line, I've written a little script that pushes a QTI file to Canvas and configures it. It's here for anyone that might find it useful; feel free to link, share, or modify as appropriate: https://gist.github.com/stevenbell/80d5f14b608e3392c068e822da48566d.
